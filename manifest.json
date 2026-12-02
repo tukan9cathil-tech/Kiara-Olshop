@@ -1,0 +1,97 @@
+{
+  "name": "KIARA Nutriverse — OLShop & Management Dashboard",
+  "short_name": "KIARA Nutriverse",
+  "description": "Platform niaga produk komersial nutrisi, jasa, program afiliasi, dan properti agensi KIARA Nutriverse lengkap dengan simulasi order, kurir, pembayaran multi-bank, dan dashboard admin.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "lang": "id-ID",
+  "dir": "ltr",
+  "categories": [
+    "shopping",
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icons/kiara-icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/kiara-icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/kiara-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Etalase & Katalog KIARA",
+      "short_name": "Etalase",
+      "description": "Jelajahi produk komersial, jasa, afiliasi, dan properti agensi",
+      "url": "./index.html#etalase-section",
+      "icons": [
+        {
+          "src": "./icons/kiara-icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Pesanan & Tracking Kurir",
+      "short_name": "Tracking",
+      "description": "Cek status pesanan dan lacak resi pengiriman",
+      "url": "./index.html#orders",
+      "icons": [
+        {
+          "src": "./icons/kiara-icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false
+}
